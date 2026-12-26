@@ -1,0 +1,50 @@
+{
+  "auto_version": "0.2.0",
+  "compatibility_version": "1.8.95",
+  "results": [
+    {
+      "engine": "lupa.lua51",
+      "lua_files_compiled": 194,
+      "reviewed_fox_contexts": 52,
+      "dynamic_display_cases": 10,
+      "existing_and_future_children": true,
+      "callbacks_and_width_args_preserved": true,
+      "client_context_source_guard_and_review": true
+    },
+    {
+      "engine": "lupa.luajit21",
+      "lua_files_compiled": 194,
+      "reviewed_fox_contexts": 52,
+      "dynamic_display_cases": 10,
+      "existing_and_future_children": true,
+      "callbacks_and_width_args_preserved": true,
+      "client_context_source_guard_and_review": true
+    }
+  ],
+  "game_launched": false,
+  "actual_visual_test_performed": false,
+  "all_installed_translation_finished": false,
+  "installed_mods_modified": false,
+  "steam_uploaded": false,
+  "setup_all_stages": "PASS",
+  "actual_translation_routes": [
+    "en->ko",
+    "zh->en->ko",
+    "ja->en->ko"
+  ],
+  "network_blocked_model_reuse": "PASS",
+  "python_tests_passed": 15,
+  "existing_reviewed_imported": 8290,
+  "new_reviewed_ui_contexts": 52,
+  "approved_training_pairs": 8521,
+  "automatic_self_training": false,
+  "weights_only_safety_bypassed": false,
+  "remaining_translation_scope": "Other installed-mod custom UI and remaining Suigintou authored narrative. Three existing-source pairs held for numeric/format review.",
+  "runtime_location": "D:\\Don't Starve Mod\\Testing Tool\\auto_korean_runtime",
+  "translation_store": "D:\\Don't Starve Mod\\Work Materials\\Auto Korean",
+  "console_stop_key": "Ctrl+G",
+  "console_mode_restored_on_exit": true,
+  "process_restart_required_for_key_change": true,
+  "latest_batch_new_pairs": 179,
+  "weights_retrained": false
+}

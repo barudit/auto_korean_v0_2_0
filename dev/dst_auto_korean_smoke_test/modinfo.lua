@@ -1,0 +1,10 @@
+name = "자동 한글화 연결 테스트"
+description = "개발판의 테스트용 문자열 3개를 등록하고 로그로 결과를 확인합니다. 게임 아이템은 추가하지 않습니다."
+author = "Auto Korean Project"
+version = "0.1.1"
+api_version = 10
+dst_compatible = true
+client_only_mod = true
+all_clients_require_mod = false
+server_only_mod = false
+priority = 0
