@@ -1,4 +1,4 @@
-﻿# One-click setup: bundled Python x64, virtual environment and all three models.
+# One-click setup: bundled Python x64, virtual environment and all three models.
 # Invoked by setup.bat. No permanent changes to execution policy or PATH.
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
@@ -77,7 +77,7 @@ try {
         if (-not $python) {
             $installer = Join-Path (Split-Path -Parent $PSScriptRoot) 'installers\python-3.11.9-amd64.exe'
             if (-not (Test-Path -LiteralPath $installer -PathType Leaf)) {
-                throw 'Bundled Python installer missing. Extract the entire ZIP again.'
+                throw 'Install Python 3.11 x64 before running setup from a source checkout.'
             }
             # SHA-256 of the official binary whose MD5 was cross-checked with python.org.
             $expected = '5EE42C4EEE1E6B4464BB23722F90B45303F79442DF63083F05322F1785F5FDDE'
@@ -123,7 +123,12 @@ try {
     Invoke-Checked $venvPython @('-m', 'pip', 'install', '-r', 'requirements.txt') 'Translation dependency installation'
     Write-Host '[4/5] Installing English, Chinese and Japanese translation models...'
     Invoke-Checked $venvPython @('install_models.py', '--cjk') 'Model installation and warm-up'
-    Invoke-Checked $venvPython @('workflow.py', 'seed', (Join-Path $PSScriptRoot 'reviewed_memory.jsonl')) 'Reviewed memory import'
+    $seed = Join-Path $PSScriptRoot 'reviewed_memory.jsonl'
+    if (Test-Path -LiteralPath $seed -PathType Leaf) {
+        Invoke-Checked $venvPython @('workflow.py', 'seed', $seed) 'Reviewed memory import'
+    } else {
+        Write-Host 'Optional local seed absent. Existing reviewed memory is preserved.'
+    }
     Write-Host '[5/5] Verifying all three translation routes...'
     Invoke-Checked $venvPython @('bridge.py', '--check-all') 'Translation verification'
     Write-Host 'SUCCESS: EN, ZH and JA -> Korean setup completed.' -ForegroundColor Green

@@ -1,0 +1,79 @@
+{
+  "version": "0.3.6",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 133,
+    "neural": 4
+  },
+  "burst": [
+    {
+      "version": "0.3.5",
+      "first": {
+        "n": 32,
+        "median_ms": 403.45,
+        "p95_ms": 802.74
+      },
+      "cached_eight": {
+        "n": 20,
+        "median_ms": 6.156,
+        "p95_ms": 12.683
+      },
+      "ready": 32,
+      "hits": 6,
+      "failed": 0,
+      "errors": 0
+    },
+    {
+      "version": "0.3.6",
+      "first": {
+        "n": 32,
+        "median_ms": 307.25,
+        "p95_ms": 504.31
+      },
+      "cached_eight": {
+        "n": 20,
+        "median_ms": 5.612,
+        "p95_ms": 6.247
+      },
+      "ready": 32,
+      "hits": 46,
+      "failed": 0,
+      "errors": 0
+    },
+    {
+      "version": "0.3.6",
+      "first": {
+        "n": 32,
+        "median_ms": 306.545,
+        "p95_ms": 503.46
+      },
+      "cached_eight": {
+        "n": 20,
+        "median_ms": 5.251,
+        "p95_ms": 8.911
+      },
+      "ready": 32,
+      "hits": 36,
+      "failed": 0,
+      "errors": 0
+    }
+  ],
+  "order": [
+    "0.3.5",
+    "0.3.6 batches only",
+    "0.3.6 batches and installed catalog"
+  ],
+  "batch_changed_outputs": 0,
+  "catalog_changed_outputs": 9,
+  "local_catalog_entries": 241554,
+  "limitations": [
+    "First-ready loopback polling at 100ms excludes game frame time",
+    "Mixed EN/ZH/JA 32 items after warmup, single trial",
+    "Broader free speech not validated",
+    "Neural model promotion still withheld"
+  ]
+}

@@ -46,6 +46,10 @@ class MemoryTests(unittest.TestCase):
         validate_pair('Gain %s in 10 seconds.','10초 동안 %s 획득.')
         for source,target in [('Gain %s','%d 획득'),('Gain 10','20 획득'),('Hello','영문\x01')]:
             with self.assertRaises(ValueError):validate_pair(source,target)
+    def test_equivalent_decimal_format_is_not_a_changed_effect(self):
+        validate_pair('Damage 0.1%, total 1.0%.','피해 0.1%, 합계 1%.')
+        with self.assertRaises(ValueError):validate_pair('Damage 0.1%, total 1.0%.','피해 0.1%, 합계 10%.')
+
     def test_rejected_model_attempt_not_retried(self):
         from unittest.mock import patch
         import workflow
@@ -57,7 +61,7 @@ class MemoryTests(unittest.TestCase):
             for _ in range(2):
                 with patch.object(sys,'argv',['workflow','draft',str(f)]):workflow.main()
         self.assertEqual(len(calls),1)
-        m=Memory(folder/'cache_reviewed.sqlite3');self.assertIsNone(m.get('A','Gain 10'));self.assertTrue(m.cached_draft('en','Gain 10')['reason']);m.close()
+        m=Memory(folder/'cache_reviewed.sqlite3');self.assertIsNone(m.get('A','Gain 10'));self.assertTrue(m.get_hold('A','Gain 10'));m.close()
 
     def test_existing_korean_preserved(self):
         self.assertEqual(self.service.lookup('기존 한글','A'),{'state':'skip'})

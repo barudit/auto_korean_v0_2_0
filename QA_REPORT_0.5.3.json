@@ -1,0 +1,149 @@
+{
+  "training": [
+    {
+      "steps": 60,
+      "pseudo_policy_reset": true,
+      "sample_start": 0,
+      "sample_position": 720,
+      "optimizer_resumed": false,
+      "quality_guard": {
+        "regressions": 19,
+        "improvements": 9,
+        "added_risks": 12
+      },
+      "self_training_examples": 2048,
+      "pseudo_exclusions": {
+        "excluded_context": 2,
+        "heldout_source": 3071,
+        "not_independent_teacher": 4910,
+        "waiting_for_stability": 73,
+        "format_or_untranslated": 737,
+        "length": 176,
+        "approved_source": 352,
+        "quality_review": 63,
+        "unrelated_web_label": 261,
+        "risk": 34,
+        "review_hold": 3
+      },
+      "candidate_hybrid_chrf": 6.92519641685293,
+      "baseline_chrf": 11.263498102410008,
+      "promoted": false,
+      "heldout_source_groups_disjoint": true,
+      "web_labels_in_pool": 0,
+      "reviewed_stream": {
+        "stream_key": "8702346ef1c29e12dba5d28c52b74155de42aff6838111463f04693f38d2b38c",
+        "sample_position": 717,
+        "sample_start": 0,
+        "distinct_rows_this_job": 717,
+        "stream_size": 99143
+      },
+      "teacher_stream": {
+        "stream_key": "14cfe7d41c1e3919f305178046ea85e24abe9ba60bda728ef4d8c4ee0ae9fb40",
+        "sample_position": 3,
+        "sample_start": 0,
+        "distinct_rows_this_job": 3,
+        "stream_size": 2048
+      },
+      "teacher_pool_changed": false
+    },
+    {
+      "steps": 120,
+      "pseudo_policy_reset": false,
+      "sample_start": 720,
+      "sample_position": 1440,
+      "optimizer_resumed": true,
+      "quality_guard": {
+        "regressions": 19,
+        "improvements": 3,
+        "added_risks": 10
+      },
+      "self_training_examples": 2048,
+      "pseudo_exclusions": {
+        "excluded_context": 2,
+        "heldout_source": 3071,
+        "not_independent_teacher": 4908,
+        "format_or_untranslated": 737,
+        "length": 176,
+        "approved_source": 352,
+        "quality_review": 63,
+        "unrelated_web_label": 261,
+        "risk": 34,
+        "review_hold": 3
+      },
+      "candidate_hybrid_chrf": 5.450978823774869,
+      "baseline_chrf": 11.263498102410008,
+      "promoted": false,
+      "heldout_source_groups_disjoint": true,
+      "new_examples": 38,
+      "reviewed_stream": {
+        "stream_key": "8702346ef1c29e12dba5d28c52b74155de42aff6838111463f04693f38d2b38c",
+        "sample_position": 1434,
+        "sample_start": 717,
+        "distinct_rows_this_job": 717,
+        "stream_size": 99143
+      },
+      "teacher_stream": {
+        "stream_key": "e4c4e90863411d0c7b0f8522a6c26b7fdacab175c8b92be753a397fc28282c21",
+        "sample_position": 3,
+        "sample_start": 0,
+        "distinct_rows_this_job": 3,
+        "stream_size": 2048
+      },
+      "teacher_pool_changed": true,
+      "expanded_moments": 0
+    }
+  ],
+  "coverage": {
+    "legacy": {
+      "distinct": 35943,
+      "repeats": 7107,
+      "drafts": 150,
+      "position": 7200
+    },
+    "mixed": {
+      "distinct": 43037,
+      "repeats": 0,
+      "drafts": 163,
+      "position": 43200
+    }
+  },
+  "version": "0.5.3",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 201,
+    "neural": 10
+  },
+  "burst": {
+    "version": "0.5.3",
+    "first": {
+      "n": 32,
+      "median_ms": 308.34,
+      "p95_ms": 604.8
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 6.296,
+      "p95_ms": 7.471
+    },
+    "ready": 32,
+    "hits": 25,
+    "failed": 0,
+    "errors": 0,
+    "web_labels": 0,
+    "latin_fragments": 0,
+    "temporary": 0
+  },
+  "validated": [
+    "Detached SQLite copy, observation times advancing, 20 draft sources withdrawn from the copy between jobs, 38 new sources in pool. Two actual 60-step runs with 64 validation groups.",
+    "6 x 7200 sample simulation, 100k equally weighted reviewed examples and 1900 drafts at weight 0.2. Teacher pool rotated by 20 rows per job. No gradient steps in simulation.",
+    "Optimizer state expansion tested with four enlarged token tensors."
+  ],
+  "limitations": [
+    "More distinct examples does not demonstrate quality improvement. Second candidate score fell. Neither eligible for promotion.",
+    "Reviewed labels or weight changes intentionally restart the stream. First upgrade from old mixed schedule starts a new sequence. No game pixel test."
+  ]
+}

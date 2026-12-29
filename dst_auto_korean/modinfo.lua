@@ -1,7 +1,7 @@
 name = "자동 한글화 - 로컬 번역 (개발판)"
-description = "검수한 번역을 재사용하고 새 문구는 로컬 모델로 초벌 번역해 검수를 기다립니다. 별도 번역 프로그램 실행 필요."
+description = "세계 입장 시 문구를 자동 번역합니다. 새 초벌 표시·조건부 초벌 학습·이미지 글자 번역을 지원하며 별도 start.bat 실행이 필요합니다."
 author = "Auto Korean Project"
-version = "0.2.0"
+version = "0.5.3"
 api_version = 10
 dst_compatible = true
 client_only_mod = true
@@ -21,12 +21,12 @@ configuration_options = {
         default = "new",
     },
     {
-        name = "ui", label = "등록된 UI 문자열", hover = "STRINGS.UI도 검사합니다. 직접 작성된 UI나 채팅은 제외됩니다.",
+        name = "ui", label = "화면 문구", hover = "등록된 UI와 직접 표시된 전용 화면 문구를 번역합니다. 채팅·입력창은 제외합니다.",
         options = {{description = "켜기", data = true}, {description = "끄기", data = false}},
         default = true,
     },
     {
-        name = "characters", label = "캐릭터 조사 대사", hover = "모드 캐릭터 및 아이템의 등록된 조사 문구를 포함합니다.",
+        name = "characters", label = "캐릭터 대사", hover = "등록된 조사·알림·행동 실패 대사를 함께 번역합니다.",
         options = {{description = "켜기", data = true}, {description = "끄기", data = false}},
         default = true,
     },

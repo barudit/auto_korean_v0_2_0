@@ -1,0 +1,112 @@
+{
+  "terms": [
+    {
+      "sources": [
+        "Blue Gem",
+        "蓝宝石"
+      ],
+      "target": "푸른 보석",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.BLUEGEM"
+    },
+    {
+      "sources": [
+        "Red Gem",
+        "红宝石"
+      ],
+      "target": "붉은 보석",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.REDGEM"
+    },
+    {
+      "sources": [
+        "Purple Gem",
+        "紫宝石"
+      ],
+      "target": "보라 보석",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.PURPLEGEM"
+    },
+    {
+      "sources": [
+        "Orange Gem",
+        "橙宝石"
+      ],
+      "target": "주황 보석",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.ORANGEGEM"
+    },
+    {
+      "sources": [
+        "Yellow Gem",
+        "黄宝石"
+      ],
+      "target": "노란 보석",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.YELLOWGEM"
+    },
+    {
+      "sources": [
+        "Green Gem",
+        "绿宝石"
+      ],
+      "target": "초록 보석",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.GREENGEM"
+    },
+    {
+      "sources": [
+        "Iridescent Gem",
+        "彩虹宝石"
+      ],
+      "target": "무지갯빛 보석",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.OPALPRECIOUSGEM"
+    },
+    {
+      "sources": [
+        "Nightmare Fuel",
+        "噩梦燃料"
+      ],
+      "target": "악몽 연료",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.NIGHTMAREFUEL"
+    },
+    {
+      "sources": [
+        "Pig King",
+        "猪王"
+      ],
+      "target": "돼지왕",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.PIGKING"
+    },
+    {
+      "sources": [
+        "Moon Rock",
+        "月岩"
+      ],
+      "target": "월석",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.MOONROCKNUGGET"
+    },
+    {
+      "sources": [
+        "Gold Nugget",
+        "金块"
+      ],
+      "target": "금",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.GOLDNUGGET"
+    },
+    {
+      "sources": [
+        "Flint",
+        "燧石"
+      ],
+      "target": "부싯돌",
+      "output_aliases": [],
+      "reference": "2391246365 STRINGS.NAMES.FLINT"
+    }
+  ]
+}

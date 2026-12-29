@@ -1,0 +1,46 @@
+{
+  "version": "0.2.2",
+  "recorded_utc": "2026-12-26T10:44:52.796502+00:00",
+  "scope": "translation model and companion only",
+  "fixed_folder": "D:\\Don't Starve Mod\\Upload\\dst_auto_korean",
+  "unit_tests_passed": 34,
+  "neural_tests_passed": 4,
+  "total_distinct_tests_passed": 38,
+  "python_general": "3.12",
+  "python_neural": "3.11",
+  "lua_mock_environments": [
+    "Lua 5.1",
+    "LuaJIT 2.1"
+  ],
+  "actual_local_translation_languages": [
+    "en",
+    "zh",
+    "ja"
+  ],
+  "approved_training_pairs_shipped": 8532,
+  "review_queue_count": 1639,
+  "actual_training": {
+    "steps": 4200,
+    "weights_changed": true,
+    "resumed_from_steps": 3600,
+    "baseline_chrf": 6.0347314987901655,
+    "candidate_hybrid_chrf": 5.369464510970918,
+    "candidate_valid_count": 58,
+    "promoted": false,
+    "heldout_source_groups_disjoint": true
+  },
+  "metric_is_accuracy_percent": false,
+  "training_uses_approved_only": true,
+  "review_holds_excluded": true,
+  "drafts_auto_approved": false,
+  "model_did_not_pass_promotion": true,
+  "actual_game_launched_this_release": false,
+  "installed_mods_modified": false,
+  "steam_uploaded": false,
+  "external_training_service_used": false,
+  "logs": {
+    "model-022-full-tests.log": "D:\\Don't Starve Mod\\Testing Tool\\auto_korean_runtime\\model-022-full-tests.log",
+    "model-022-neural-tests.log": "D:\\Don't Starve Mod\\Testing Tool\\auto_korean_runtime\\model-022-neural-tests.log",
+    "model-022-real-routes.log": "D:\\Don't Starve Mod\\Testing Tool\\auto_korean_runtime\\model-022-real-routes.log"
+  }
+}

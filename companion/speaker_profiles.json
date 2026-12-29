@@ -1,0 +1,159 @@
+{
+  "VIKKOKO_ASCENDED": {
+    "context_aliases": [
+      "VIKKOKO_ASCENDED"
+    ],
+    "voice": "casual",
+    "description": "위엄을 지키는 각성 위코코. 검수한 대사 예문으로 말투 학습.",
+    "training_weight": 1.0
+  },
+  "VIKKOKO": {
+    "context_aliases": [
+      "VIKKOKO"
+    ],
+    "voice": "casual",
+    "description": "위코코의 검수한 원래 대사 말투 유지.",
+    "training_weight": 1.0
+  },
+  "ILUNETH": {
+    "context_aliases": [
+      "ILUNETH"
+    ],
+    "voice": "casual",
+    "description": "밝고 장난기 있는 일루네스.",
+    "training_weight": 1.0
+  },
+  "SHINKU": {
+    "context_aliases": [
+      "SHINKU"
+    ],
+    "voice": "casual",
+    "description": "차분하고 단호하며 품위를 지키는 신쿠.",
+    "training_weight": 1.0
+  },
+  "SUIGINTOU": {
+    "context_aliases": [
+      "SUIGINTOU"
+    ],
+    "voice": "casual",
+    "description": "냉소적이고 도도한 스이긴토. 승인 예문이 충분할 때 학습.",
+    "training_weight": 1.0
+  },
+  "YUKISHIO": {
+    "context_aliases": [
+      "SETSURO",
+      "YUKISHIO"
+    ],
+    "voice": "casual",
+    "description": "유키시오의 기존 검수 대사 말투를 따름.",
+    "training_weight": 1.0
+  },
+  "MEM": {
+    "context_aliases": [
+      "CHARACTERS.MEM.",
+      "MANGEM"
+    ],
+    "voice": "casual",
+    "description": "망이목의 기존 검수 대사 말투를 따름.",
+    "training_weight": 1.0
+  },
+  "UI": {
+    "voice": "neutral",
+    "description": "짧고 명확한 이름·설정·설명.",
+    "training_weight": 1.0
+  },
+  "OTHER": {
+    "voice": "neutral",
+    "description": "화자 자료가 없으면 기본 번역과 검수를 사용.",
+    "training_weight": 1.0
+  },
+  "ANNLEDAZ": {
+    "context_aliases": [
+      "CHARACTERS.ANNLEDAZ."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "FAKE_WAGSTAFF": {
+    "context_aliases": [
+      "CHARACTERS.FAKE_WAGSTAFF."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "GALDERA": {
+    "context_aliases": [
+      "CHARACTERS.GALDERA."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "LAKE": {
+    "context_aliases": [
+      "CHARACTERS.LAKE."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "RIKO": {
+    "context_aliases": [
+      "CHARACTERS.RIKO."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "SUKI": {
+    "context_aliases": [
+      "STRINGS.CHARACTERS.SUKI.",
+      "DIALOGUE.SUKI."
+    ],
+    "voice": "classical",
+    "description": "수키. 오래된 숲의 아이답게 차분한 옛말 어투. 기존 검수 대사를 우선 재사용.",
+    "training_weight": 1.2
+  },
+  "WILISHA": {
+    "context_aliases": [
+      "CHARACTERS.WILISHA."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "WORMWOOD": {
+    "context_aliases": [
+      "CHARACTERS.WORMWOOD."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "WORTOX": {
+    "context_aliases": [
+      "CHARACTERS.WORTOX."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "WURT": {
+    "context_aliases": [
+      "CHARACTERS.WURT."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  },
+  "WX78": {
+    "context_aliases": [
+      "CHARACTERS.WX78."
+    ],
+    "voice": "reference",
+    "description": "기존 검수 대사의 화자 말투를 유지합니다.",
+    "training_weight": 1.0
+  }
+}

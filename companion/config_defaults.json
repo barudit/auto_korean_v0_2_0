@@ -1,0 +1,65 @@
+{
+  "learning_settings.json": {
+    "self_training": {
+      "enabled": true,
+      "weight": 0.2,
+      "max_fraction": 0.1,
+      "max_examples": 2048,
+      "minimum_examples": 32,
+      "min_observations": 2,
+      "min_stable_seconds": 60
+    }
+  },
+  "speaker_profiles.json": {
+    "SUKI": {
+      "context_aliases": [
+        "STRINGS.CHARACTERS.SUKI.",
+        "DIALOGUE.SUKI."
+      ],
+      "voice": "classical",
+      "description": "수키. 오래된 숲의 아이답게 차분한 옛말 어투. 기존 검수 대사를 우선 재사용.",
+      "training_weight": 1.2
+    }
+  },
+  "image_settings.json": {
+    "enabled": true,
+    "min_confidence": 0.8
+  },
+  "image_overrides.json": {
+    "f1a7a8628a531ffc6283a085ca3398c98e5b15668e5035d028909e445ed74466": {
+      "mod": "3801425683",
+      "texture": "flight.tex",
+      "reason": "Human read stylized original image; exact asset digest guard",
+      "lines": [
+        {
+          "index": 0,
+          "text": "飞行",
+          "confidence": 1.0,
+          "x": 50,
+          "y": 14,
+          "w": 180,
+          "h": 70,
+          "reviewed_geometry": true
+        }
+      ]
+    },
+    "17732157fe3f5e50608f62471a4af0985c542fc497a5565b5324566809c0e2c4": {
+      "mod": "3801425683",
+      "texture": "sage.tex",
+      "reason": "Human read ornamental character; Korean caption preserves central art",
+      "lines": [
+        {
+          "index": 0,
+          "text": "贤",
+          "confidence": 1.0,
+          "x": 30,
+          "y": 205,
+          "w": 196,
+          "h": 42,
+          "reviewed_geometry": true,
+          "caption": true
+        }
+      ]
+    }
+  }
+}

@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 
 BUNDLE = Path(__file__).resolve().parent.parent
-PROJECT = next((p for p in BUNDLE.parents if (p / "AGENTS.md").is_file() and (p / "Upload").is_dir()), BUNDLE)
+PROJECT = BUNDLE if os.environ.get("DST_CLOUD_CHECK")=="1" else next((p for p in BUNDLE.parents if (p / "AGENTS.md").is_file() and (p / "Upload").is_dir()), BUNDLE)
 RUNTIME = PROJECT / "Testing Tool" / "auto_korean_runtime"
 STORE = PROJECT / "Work Materials" / "Auto Korean"
 

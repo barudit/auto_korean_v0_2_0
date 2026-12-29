@@ -15,32 +15,44 @@ def main():
             if not a.input: p.error('JSONL input required')
             from bridge import source_language,ArgosBackend
             backend=None
-            existing_drafts={(r["lang"],r["source"]):r["target"] for r in memory.rows() if r["status"]=="draft"}
             for line in a.input.read_text('utf-8-sig').splitlines():
                 if not line.strip():continue
                 r=json.loads(line);source=r['source'];context=r['context']
                 if a.action=='draft':
-                    if memory.get(context,source):continue
-                    lang=r.get('lang') or source_language(source)
+                    if memory.get(context,source) or memory.get_hold(context,source):continue
+                    # Same conservative detector as the game service: retain existing Korean.
+                    lang=source_language(source)
                     if not lang:continue
-                    attempt=memory.cached_draft(lang,source)
-                    if attempt and attempt['reason']:continue
-                    result=attempt['result'] if attempt else existing_drafts.get((lang,source))
-                    if result is None:
-                        if backend is None:backend=ArgosBackend()
-                        result=backend(lang,source)
-                        memory.cache_draft(lang,source,result)
-                        if result:existing_drafts[(lang,source)]=result
-                    if result:
-                        try:memory.put(context,source,result,lang)
-                        except ValueError:continue
+                    if backend is None:
+                        from continual_learning import LearnedDraftBackend
+                        backend=LearnedDraftBackend(ArgosBackend())
+                    # A model revision or a different speaker must not reuse another draft.
+                    cache_key=lang+'|'+backend.engine_tag(context)
+                    attempt=memory.cached_draft(cache_key,source)
+                    if attempt and attempt['reason']:
+                        memory.hold(context,source,attempt['result'],lang,attempt['reason']);continue
+                    result=attempt['result'] if attempt else backend(lang,source,context)
+                    if not attempt:memory.cache_draft(cache_key,source,result)
+                    try:
+                        memory.put(context,source,result,lang)
+                        memory.set_quality(context,source,dict(getattr(backend,'last_info',{})))
+                    except ValueError as exc:memory.hold(context,source,result,lang,str(exc))
                 else:
                     if a.action=='seed':
                         existing=memory.get(context,source)
                         if existing and existing['status']=='approved':continue
                     if not r.get('provenance'):raise ValueError('Reviewed provenance required')
-                    memory.put(context,source,r['target'],r.get('lang','unknown'),'approved',r['provenance'])
+                    if a.action=='approve':r['provenance']='user-correction: '+r['provenance']
+                    try:memory.put(context,source,r['target'],r.get('lang','unknown'),'approved',r['provenance'])
+                    except ValueError as exc:
+                        if a.action!='seed':raise
+                        memory.hold(context,source,r['target'],r.get('lang','unknown'),str(exc))
         print(json.dumps(memory.export(STORE/'exports'),ensure_ascii=False))
+        if a.action in ('approve','seed'):
+            from runtime_paths import STORE as canonical
+            if STORE==canonical:
+                from continual_learning import maybe_start
+                print(json.dumps(maybe_start(),ensure_ascii=False))
     finally:memory.close()
 
 if __name__=='__main__':main()

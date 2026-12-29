@@ -1,0 +1,87 @@
+{
+  "folds": [
+    {
+      "eligible": 171,
+      "empty_before": 10,
+      "empty_after": 5,
+      "changed": 5,
+      "better": 5,
+      "worse": 0,
+      "before": 11.685242977063526,
+      "after": 13.715706605734736
+    },
+    {
+      "eligible": 163,
+      "empty_before": 3,
+      "empty_after": 3,
+      "changed": 0,
+      "better": 0,
+      "worse": 0,
+      "before": 10.836558048253853,
+      "after": 10.836558048253853
+    },
+    {
+      "eligible": 160,
+      "empty_before": 0,
+      "empty_after": 0,
+      "changed": 0,
+      "better": 0,
+      "worse": 0,
+      "before": 13.38950627993307,
+      "after": 13.38950627993307
+    },
+    {
+      "eligible": 170,
+      "empty_before": 2,
+      "empty_after": 2,
+      "changed": 0,
+      "better": 0,
+      "worse": 0,
+      "before": 10.990611291936355,
+      "after": 10.990611291936355
+    }
+  ],
+  "counts": {
+    "eligible": 664,
+    "empty_before": 15,
+    "empty_after": 10,
+    "changed": 5,
+    "better": 5,
+    "worse": 0
+  },
+  "version": "0.5.1",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 193,
+    "neural": 9
+  },
+  "burst": {
+    "version": "0.5.1",
+    "first": {
+      "n": 32,
+      "median_ms": 308.59,
+      "p95_ms": 605.95
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.848,
+      "p95_ms": 9.162
+    },
+    "ready": 32,
+    "hits": 36,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Four target-based folds, full source overlap removed. Argos output and opening corrections replayed for final context rules. Empty outputs counted as zero chrF.",
+    "Worker with empty model, previous hold and learned opening, non-teacher quality tag, formatting and speaker boundaries."
+  ],
+  "limitations": [
+    "All five recoveries were on the investigated fold. Zero extra recoveries in 493 additional examples. No proof of broad generalization.",
+    "Nonempty is not equivalent to valid Korean. No game pixel test."
+  ]
+}

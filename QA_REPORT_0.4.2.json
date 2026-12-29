@@ -1,0 +1,83 @@
+{
+  "asian_names": {
+    "chinese_s": {
+      "total": 7001,
+      "matches": 176,
+      "exact": 157,
+      "old_exact": 0,
+      "better": 174,
+      "worse": 1,
+      "old_chrf": 11.842502808887467,
+      "new_chrf": 92.48678029514787,
+      "old_ms": 97.69204999997783,
+      "new_ms": 0.020799999902010313,
+      "items": 62,
+      "item_exact": 54
+    },
+    "chinese_t": {
+      "total": 6998,
+      "matches": 174,
+      "exact": 154,
+      "old_exact": 0,
+      "better": 173,
+      "worse": 1,
+      "old_chrf": 11.118427222125664,
+      "new_chrf": 91.94487172716937,
+      "old_ms": 100.15175000000909,
+      "new_ms": 0.02055000004475005,
+      "items": 61,
+      "item_exact": 52
+    },
+    "japanese": {
+      "total": 6933,
+      "matches": 67,
+      "exact": 59,
+      "old_exact": 2,
+      "better": 64,
+      "worse": 2,
+      "old_chrf": 9.03614639550229,
+      "new_chrf": 92.3230892984241,
+      "old_ms": 83.49330000010013,
+      "new_ms": 0.02189999986512703,
+      "items": 23,
+      "item_exact": 18
+    }
+  },
+  "version": "0.4.2",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 160,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.4.2",
+    "first": {
+      "n": 32,
+      "median_ms": 306.74,
+      "p95_ms": 604.09
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.64,
+      "p95_ms": 9.331
+    },
+    "ready": 32,
+    "hits": 31,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Grouped 5-fold catalog test seed 790523, held-out source, context and Korean target, catalog misses with new predictions only. Baseline generic rules and Argos on empty memory.",
+    "Name and skin noun isolation",
+    "Multiword modifiers and local Japanese draft service"
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

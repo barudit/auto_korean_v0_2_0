@@ -1,0 +1,42 @@
+{
+  "version": "0.3.8",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 142,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.3.8",
+    "first": {
+      "n": 32,
+      "median_ms": 305.57,
+      "p95_ms": 504.22
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.438,
+      "p95_ms": 8.593
+    },
+    "ready": 32,
+    "hits": 35,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "2.1s simulated delayed retranslation",
+    "review wins over late draft",
+    "fair queued service",
+    "dynamic name correction and hold",
+    "Lua 5.1 and LuaJIT refresh after heartbeat",
+    "OCR provisional and final text in Lua mocks"
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

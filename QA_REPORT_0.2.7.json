@@ -1,0 +1,122 @@
+{
+  "version": "0.2.7",
+  "recorded_utc": "2026-12-27T03:01:42.257512+00:00",
+  "general_passed": 96,
+  "neural_passed": 4,
+  "total_unique_passed": 100,
+  "lua_pending_ui_backlog_regression": true,
+  "installed_directly_applied": true,
+  "installed_source_sha256": "7f7ab056f3a6707421ce60ee5505112d8c3b06251103cf9ed466bd63e7f47088",
+  "actual_mod_checks": {
+    "3831573286": {
+      "version": "0.9.48",
+      "actual_items": [
+        "iluneth_magic_hat",
+        "iluneth_magic_sword",
+        "iluneth_moonbell",
+        "iluneth_page_a03"
+      ],
+      "actual_ui": [
+        "IlunethBuffBar",
+        "IlunethFortuneReset"
+      ],
+      "selected_rendered_labels_verified": true,
+      "remaining_other_pages": true
+    },
+    "3721602498": {
+      "version": "1.5.0",
+      "actual_character": "ouroboros_suigintou",
+      "actual_items": [
+        "suigintou_mercury_sword",
+        "suigintou_witch_hat",
+        "sgd_suigintou_diary",
+        "sgd_crystal_petal"
+      ],
+      "actual_ui": [
+        "diary index and trials",
+        "diary equipment selected entries",
+        "dragonwhip damage",
+        "dragonwhip growth",
+        "dragonwhip effects"
+      ],
+      "remaining_other_pages": true,
+      "selected_rendered_labels_verified": true,
+      "remaining_unparsed_legacy_dump": [
+        "suigintou_spells"
+      ]
+    },
+    "3801425683": {
+      "version": "0.18.92",
+      "actual_character": "rimuru_playtest",
+      "native_guide_pages_text_checked": 51,
+      "untranslated_or_pending": 0,
+      "approved_reference_mismatches": 0,
+      "lost_words_in_pagination": 0,
+      "all_pages_visually_checked": false,
+      "selected_visual_pages": [
+        2,
+        6,
+        8,
+        19
+      ],
+      "actual_dry_and_wet_inventory_names_checked": 8,
+      "remaining_other_screens_dialogues_and_image_text": true,
+      "default_configuration_tested": true,
+      "source_files_modified": false,
+      "test_storage_isolated": true,
+      "original_warning_observed": "rimuru_oath_vault_page: net partial byte 10 out of range [0,7]; original vault index is net_tinybyte; translation code does not change it"
+    },
+    "3225961625": {
+      "version": "1.4.3.1",
+      "actual_character": "suki",
+      "native_screen": "screens/suki_birdmailbox",
+      "reviewed_articles_reused": 19,
+      "older_articles_through_1_3_7_6": 9,
+      "native_rows_checked": 1002,
+      "article_word_mismatches": 0,
+      "article_width_or_row_height_overflow": 0,
+      "all_articles_visually_checked": false,
+      "selected_visual_article_positions": {
+        "1": [
+          "top"
+        ],
+        "11": [
+          "middle",
+          "ending"
+        ],
+        "19": [
+          "top",
+          "ending"
+        ]
+      },
+      "actual_unique_item_names_checked": 3,
+      "actual_item_name_screenshot_verified": true,
+      "current_cn_and_en_source_guards": true,
+      "keyboard_mouse_input": false,
+      "source_files_modified": false,
+      "byte_identical_local_source_files_checked": 468,
+      "remaining_other_screens_items_and_dialogue": true,
+      "existing_article_reference_not_unaligned_training": true
+    }
+  },
+  "all_installed_mods_complete": false,
+  "keyboard_mouse_input": false,
+  "reviewed_additions_corrections": 35,
+  "scope": "Original installed mod copies, isolated actual graphical client and dedicated server. No client globals adapter.",
+  "reviewed_seed_rows": 128994,
+  "reviewed_suigintou_paths": 516,
+  "reviewed_suigintou_exact": 2229,
+  "reviewed_literal_reuse_additions": 2391,
+  "general_skipped": 4,
+  "installed_mod_hashes": {
+    "modmain.lua": "7f7ab056f3a6707421ce60ee5505112d8c3b06251103cf9ed466bd63e7f47088",
+    "modinfo.lua": "692057de2ca7f14b69a8615d34a7ad4d5a615e95c0772c4f12ea681bf36550a7",
+    "scripts/autoko_suigintou_reviewed.lua": "e22ea2560a3121e37a0eaf5b1f7df8af4fd18b0f43caf1ef7231c8eb04fa4cee",
+    "scripts/autoko_rimuru_layout.lua": "9121c6c62985ed35d0c5c1b2d42d6297d8385262f65074121b0e83fb39dd9022",
+    "scripts/autoko_tree_layout.lua": "9567a0cc679518a3be36946a00f74580b7d4da2c1f809188b16aaa4e1bba35ab",
+    "scripts/autoko_tree_news.lua": "a28fcfddbb7780767aaef8d44a03c03ea69e15062586f281864fda2640e31707"
+  },
+  "uploaded": false,
+  "paused_screen_static_task_regression": true,
+  "tree_source_guard_and_all_article_word_regression": true
+}

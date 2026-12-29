@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "min_interval_seconds": 1800,
+  "continuation_interval_seconds": 7200,
+  "max_rounds_same_dataset": 6,
+  "steps_per_job": 600,
+  "time_budget_seconds": 180,
+  "validation_examples": 64,
+  "cpu_threads": 2,
+  "train_on_start": true,
+  "self_training": {
+    "semantic_filter": "audit",
+    "enabled": true,
+    "weight": 0.2,
+    "max_fraction": 0.1,
+    "max_examples": 2048,
+    "minimum_examples": 32,
+    "min_observations": 2,
+    "min_stable_seconds": 60
+  }
+}

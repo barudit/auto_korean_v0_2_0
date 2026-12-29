@@ -1,0 +1,111 @@
+{
+  "training": [
+    {
+      "steps": 60,
+      "pseudo_policy_reset": true,
+      "sample_start": 0,
+      "sample_position": 720,
+      "optimizer_resumed": false,
+      "quality_guard": {
+        "regressions": 22,
+        "improvements": 4,
+        "added_risks": 14
+      },
+      "self_training_examples": 2048,
+      "pseudo_exclusions": {
+        "excluded_context": 2,
+        "heldout_source": 3071,
+        "not_independent_teacher": 4910,
+        "waiting_for_stability": 73,
+        "format_or_untranslated": 737,
+        "length": 176,
+        "approved_source": 352,
+        "quality_review": 63,
+        "unrelated_web_label": 261,
+        "risk": 34,
+        "review_hold": 3
+      },
+      "candidate_hybrid_chrf": 5.720518476002327,
+      "baseline_chrf": 11.263498102410008,
+      "promoted": false,
+      "heldout_source_groups_disjoint": true,
+      "web_labels_in_pool": 0
+    },
+    {
+      "steps": 120,
+      "pseudo_policy_reset": false,
+      "sample_start": 720,
+      "sample_position": 1440,
+      "optimizer_resumed": true,
+      "quality_guard": {
+        "regressions": 22,
+        "improvements": 4,
+        "added_risks": 10
+      },
+      "self_training_examples": 2048,
+      "pseudo_exclusions": {
+        "excluded_context": 2,
+        "heldout_source": 3071,
+        "not_independent_teacher": 4910,
+        "waiting_for_stability": 73,
+        "format_or_untranslated": 737,
+        "length": 176,
+        "approved_source": 352,
+        "quality_review": 63,
+        "unrelated_web_label": 261,
+        "risk": 34,
+        "review_hold": 3
+      },
+      "candidate_hybrid_chrf": 6.584721066872742,
+      "baseline_chrf": 11.263498102410008,
+      "promoted": false,
+      "heldout_source_groups_disjoint": true
+    }
+  ],
+  "version": "0.5.2",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 198,
+    "neural": 9
+  },
+  "burst": {
+    "version": "0.5.2",
+    "first": {
+      "n": 32,
+      "median_ms": 307.06,
+      "p95_ms": 705.1
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 6.026,
+      "p95_ms": 9.008
+    },
+    "ready": 32,
+    "hits": 28,
+    "failed": 0,
+    "errors": 0,
+    "web_labels": 0,
+    "latin_fragments": 0,
+    "temporary": 0
+  },
+  "audit": {
+    "draft": 13622,
+    "web_label_flags": 277,
+    "approved": 129127,
+    "approved_flags": 0,
+    "prior_pool": 2048,
+    "prior_flags": 37
+  },
+  "validated": [
+    "Read-only audit, detached retraining with frozen observation eligibility and blocked publishing. Restored stream on second job.",
+    "Seven corrected labels in loopback fixture. Added ready-response checks for Latin fragments, web boilerplate and temporary text."
+  ],
+  "limitations": [
+    "With observation times advancing, first resume trial failed the continuous-position assertion. Pool changes can reset the sample order.",
+    "No proof of broad semantic improvement. 22 regression cases on second training evaluation. No game pixel test."
+  ]
+}

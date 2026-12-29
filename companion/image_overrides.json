@@ -1,0 +1,37 @@
+{
+  "f1a7a8628a531ffc6283a085ca3398c98e5b15668e5035d028909e445ed74466": {
+    "mod": "3801425683",
+    "texture": "flight.tex",
+    "reason": "Human read stylized original image; exact asset digest guard",
+    "lines": [
+      {
+        "index": 0,
+        "text": "飞行",
+        "confidence": 1.0,
+        "x": 50,
+        "y": 14,
+        "w": 180,
+        "h": 70,
+        "reviewed_geometry": true
+      }
+    ]
+  },
+  "17732157fe3f5e50608f62471a4af0985c542fc497a5565b5324566809c0e2c4": {
+    "mod": "3801425683",
+    "texture": "sage.tex",
+    "reason": "Human read ornamental character; Korean caption preserves central art",
+    "lines": [
+      {
+        "index": 0,
+        "text": "贤",
+        "confidence": 1.0,
+        "x": 30,
+        "y": 205,
+        "w": 196,
+        "h": 42,
+        "reviewed_geometry": true,
+        "caption": true
+      }
+    ]
+  }
+}

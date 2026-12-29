@@ -1,0 +1,49 @@
+{
+  "routing": {
+    "version": "0.3.9",
+    "ambiguous": 623,
+    "cases": 1745,
+    "generic_reused": 0,
+    "context_correct": 1721,
+    "no_choice": 24,
+    "wrong": 0
+  },
+  "version": "0.3.9",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 144,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.3.9",
+    "first": {
+      "n": 32,
+      "median_ms": 304.27,
+      "p95_ms": 603.52
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.53,
+      "p95_ms": 8.867
+    },
+    "ready": 32,
+    "hits": 35,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Wilson and generic speaker mapping",
+    "LOOKAT context expiry and ignore player targets",
+    "Lua 5.1 and LuaJIT mock tests",
+    "Conflicting inspection states withheld"
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

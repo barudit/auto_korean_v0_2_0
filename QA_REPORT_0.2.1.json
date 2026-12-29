@@ -1,0 +1,41 @@
+{
+  "auto_version": "0.2.1",
+  "fixed_issue": "modmain line 4: pcall is not exported by DST CreateEnvironment",
+  "related_helpers_fixed": [
+    "pcall",
+    "next",
+    "tonumber"
+  ],
+  "globals_resolved_explicitly": true,
+  "unit_tests_passed": 19,
+  "engines": [
+    "Lua 5.1",
+    "LuaJIT 2.1"
+  ],
+  "old_error_reproduced": true,
+  "actual_CreateEnvironment_used": true,
+  "engine_mods_lua_sha256": "4fc1f9760c6aa44bb113e07bbf8931326dbd496f12d8e28276627bbdf3291f17",
+  "covered_paths": [
+    "initialization",
+    "JSON unavailable",
+    "request queue",
+    "response callback",
+    "source changed while request pending",
+    "review draft not applied",
+    "dedicated-server client scheduling skipped",
+    "Ctrl+G stop",
+    "translation memory and approved training export"
+  ],
+  "installed_mods_modified": false,
+  "game_launched": false,
+  "steam_uploaded": false,
+  "approved_training_pairs_shipped": 8521,
+  "console_stop_key": "Ctrl+G",
+  "remaining_installed_mod_translation_complete": false,
+  "background_game_engine_integration": "PASS",
+  "native_scheduler_and_http_tested": true,
+  "approved_translation_application_tested": true,
+  "review_gate_tested_in_game_engine": true,
+  "test_used_client_globals_adapter": true,
+  "visual_layout_tested": false
+}

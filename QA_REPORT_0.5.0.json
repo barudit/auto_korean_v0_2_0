@@ -1,0 +1,47 @@
+{
+  "openings": {
+    "eligible": 171,
+    "no_output": 10,
+    "total": 161,
+    "changed": 33,
+    "better": 31,
+    "worse": 0,
+    "before": 9.265231695619354,
+    "after": 12.41103446632213
+  },
+  "version": "0.5.0",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 189,
+    "neural": 9
+  },
+  "burst": {
+    "version": "0.5.0",
+    "first": {
+      "n": 32,
+      "median_ms": 306.07,
+      "p95_ms": 605.79
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.945,
+      "p95_ms": 7.704
+    },
+    "ready": 32,
+    "hits": 33,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Held out Korean target groups by SHA256 mod 4, removed overlapping full source lines before collecting opening patterns. Evaluated eligible English, Japanese and Chinese lines using Argos plus catalog display adjustment.",
+    "Speaker isolation, disallowed placeholders and conflicting evidence, preservation of training text and manual corrections"
+  ],
+  "limitations": [
+    "10 missing base outputs excluded from chrF. Character overlap does not prove semantic accuracy.",
+    "Subset with repeated openings only. Full service tested separately, game not launched."
+  ]
+}

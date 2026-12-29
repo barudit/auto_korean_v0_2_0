@@ -1,0 +1,164 @@
+{
+  "semantic_trials": {
+    "71849": {
+      "n": 270,
+      "reviewed_flagged": 2,
+      "mismatches_flagged": 148
+    },
+    "135899": {
+      "n": 270,
+      "reviewed_flagged": 0,
+      "mismatches_flagged": 165
+    },
+    "584921": {
+      "n": 270,
+      "reviewed_flagged": 3,
+      "mismatches_flagged": 168
+    },
+    "811634": {
+      "n": 270,
+      "reviewed_flagged": 3,
+      "mismatches_flagged": 145
+    }
+  },
+  "scorer": {
+    "audit": {
+      "en": {
+        "n": 192,
+        "reviewed_flagged": 1,
+        "mismatches_flagged": 111
+      },
+      "zh": {
+        "n": 192,
+        "reviewed_flagged": 2,
+        "mismatches_flagged": 111
+      },
+      "ja": {
+        "n": 192,
+        "reviewed_flagged": 3,
+        "mismatches_flagged": 119
+      }
+    },
+    "dataset": "16c735e3711ea891f5cd4c371d86f2e9db94d83cb2683d99cdf5b1aa987de5f0",
+    "accepted": true,
+    "trained": 189016,
+    "loss": [
+      1.6455,
+      0.3855,
+      0.2423,
+      0.1965
+    ],
+    "correct": {
+      "en": 158,
+      "zh": 156,
+      "ja": 137
+    },
+    "previous": {
+      "en": 0,
+      "zh": 0,
+      "ja": 0
+    },
+    "per_language": {
+      "en": 192,
+      "zh": 192,
+      "ja": 192
+    },
+    "examples": 2048,
+    "kept": 1999,
+    "seconds": 40.67,
+    "unchanged_skip": true
+  },
+  "training_comparison": {
+    "exclude": {
+      "dataset": "0f7b784437b13b63b4a8813ff187d37b67085a99a761ee6bff2983734e8e8414",
+      "resumed_from_steps": 3040,
+      "steps": 3100,
+      "semantic_filter": "verified",
+      "semantic_flags": null,
+      "self_training_examples": 2000,
+      "filter_seconds": 42.77,
+      "baseline_chrf": 11.263498102410008,
+      "candidate_hybrid_chrf": 6.793463920481078,
+      "quality_guard": {
+        "regressions": 19,
+        "improvements": 11,
+        "added_risks": 17
+      },
+      "promotion_eligible": false,
+      "promoted": false
+    },
+    "control-": {
+      "dataset": "0f7b784437b13b63b4a8813ff187d37b67085a99a761ee6bff2983734e8e8414",
+      "resumed_from_steps": 3040,
+      "steps": 3100,
+      "semantic_filter": "disabled",
+      "semantic_flags": null,
+      "self_training_examples": 2048,
+      "filter_seconds": 0,
+      "baseline_chrf": 11.263498102410008,
+      "candidate_hybrid_chrf": 7.529290215348427,
+      "quality_guard": {
+        "regressions": 17,
+        "improvements": 9,
+        "added_risks": 16
+      },
+      "promotion_eligible": false,
+      "promoted": false
+    },
+    "audit-": {
+      "dataset": "0f7b784437b13b63b4a8813ff187d37b67085a99a761ee6bff2983734e8e8414",
+      "resumed_from_steps": 3040,
+      "steps": 3100,
+      "semantic_filter": "audit",
+      "semantic_flags": 48,
+      "self_training_examples": 2048,
+      "filter_seconds": 43.31,
+      "baseline_chrf": 11.263498102410008,
+      "candidate_hybrid_chrf": 7.529290215348427,
+      "quality_guard": {
+        "regressions": 17,
+        "improvements": 9,
+        "added_risks": 16
+      },
+      "promotion_eligible": false,
+      "promoted": false
+    }
+  },
+  "version": "0.4.7",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 177,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.4.7",
+    "first": {
+      "n": 32,
+      "median_ms": 308.62,
+      "p95_ms": 604.31
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.578,
+      "p95_ms": 9.464
+    },
+    "ready": 32,
+    "hits": 40,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Controlled detached runs with identical generator inputs before filtering and resumed checkpoint step",
+    "Advisory priority only, changed text and approved labels exempt",
+    "Review matching tested against shifted sentences. Not an estimate of real mistranslation rate."
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

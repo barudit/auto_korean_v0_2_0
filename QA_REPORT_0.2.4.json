@@ -1,0 +1,70 @@
+{
+  "version": "0.2.4",
+  "recorded_utc": "2026-12-26T12:07:08.702451+00:00",
+  "general_tests_passed": 57,
+  "actual_neural_tests_passed": 4,
+  "total_unique_tests_passed": 61,
+  "real_draft_http_test": {
+    "pass": true,
+    "actual_model_calls": true,
+    "game_launched": false,
+    "training_labels_created": 0,
+    "cases": [
+      {
+        "source": "An enchanted stone.",
+        "first_response": {
+          "state": "pending",
+          "text": "번역 중…",
+          "temporary": true
+        },
+        "actual_model_draft": "실내 장식품",
+        "elapsed_seconds": 0.515
+      },
+      {
+        "source": "这是一顶魔法帽。",
+        "first_response": {
+          "state": "pending",
+          "text": "번역 중…",
+          "temporary": true
+        },
+        "actual_model_draft": "마법의 모자입니다.",
+        "elapsed_seconds": 0.422
+      },
+      {
+        "source": "Gain %s for 10 seconds.",
+        "first_response": {
+          "state": "pending",
+          "text": "번역 중… (%s · 10)",
+          "temporary": true
+        },
+        "actual_model_draft": "10 초에 %s를 얻습니다.",
+        "elapsed_seconds": 0.219
+      },
+      {
+        "source": "新しい帽子です。",
+        "first_response": {
+          "state": "pending",
+          "text": "번역 중…",
+          "temporary": true
+        },
+        "actual_model_draft": "새로운 모자",
+        "elapsed_seconds": 0.406
+      }
+    ]
+  },
+  "source_templates_and_number_order_preserved": true,
+  "old_drafts_displayed_while_refreshing": true,
+  "new_model_revision_refresh_test_passed": true,
+  "same_game_pending_to_actual_draft_lua_test_passed": true,
+  "new_world_source_restore_and_refresh_lua_test_passed": true,
+  "visible_item_priority_test_passed": true,
+  "pending_labels_are_translations": false,
+  "machine_outputs_auto_approved": false,
+  "installed_mods_modified": false,
+  "game_launched": false,
+  "actual_visual_layout_tested": false,
+  "keyboard_mouse_used": false,
+  "uploaded": false,
+  "apply_button_executed": false,
+  "registered_strings_only": true
+}

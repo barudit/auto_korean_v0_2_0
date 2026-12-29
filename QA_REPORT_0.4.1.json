@@ -1,0 +1,62 @@
+{
+  "compound": {
+    "total": 7304,
+    "added": 431,
+    "exact": 412,
+    "old_exact": 5,
+    "better": 424,
+    "worse": 0,
+    "old_chrf": 6.579340091469629,
+    "new_chrf": 97.12252384310162,
+    "old_ms": 39.34049999998024,
+    "new_ms": 0.018400000044493936,
+    "NAMES": {
+      "count": 66,
+      "exact": 54,
+      "english": 64
+    },
+    "SKIN_NAMES": {
+      "count": 365,
+      "exact": 358,
+      "english": 365
+    }
+  },
+  "version": "0.4.1",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 155,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.4.1",
+    "first": {
+      "n": 32,
+      "median_ms": 306.47,
+      "p95_ms": 603.15
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.913,
+      "p95_ms": 9.829
+    },
+    "ready": 32,
+    "hits": 31,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "5-fold normalized source and target exclusions, seed 86326. Scores apply to new compound matches only. Baseline uses previous catalog, patterns and Argos without neural checkpoint.",
+    "Full tail preservation",
+    "Review propagation in local service",
+    "Chinese and Japanese synthetic fixtures"
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

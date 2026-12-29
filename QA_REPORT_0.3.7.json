@@ -1,0 +1,119 @@
+{
+  "version": "0.3.7",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 138,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.3.7",
+    "first": {
+      "n": 32,
+      "median_ms": 305.83,
+      "p95_ms": 503.3
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.086,
+      "p95_ms": 8.7
+    },
+    "ready": 32,
+    "hits": 38,
+    "failed": 0,
+    "errors": 0
+  },
+  "lexical_applied": [
+    "ja"
+  ],
+  "lexical_shadow": [
+    "zh"
+  ],
+  "cross_validation": [
+    {
+      "en": {
+        "n": 90,
+        "means": [
+          9.245211111111114,
+          10.201011111111113,
+          10.201011111111113
+        ],
+        "changed": 0,
+        "better": 0,
+        "worse": 0
+      },
+      "ja": {
+        "n": 90,
+        "means": [
+          8.091911111111111,
+          8.6979,
+          8.796333333333335
+        ],
+        "changed": 8,
+        "better": 4,
+        "worse": 3
+      },
+      "zh": {
+        "n": 90,
+        "means": [
+          9.25182222222222,
+          9.497077777777779,
+          9.497077777777779
+        ],
+        "changed": 0,
+        "better": 0,
+        "worse": 0
+      }
+    },
+    {
+      "en": {
+        "n": 90,
+        "means": [
+          10.884822222222223,
+          10.842744444444447,
+          10.842744444444447
+        ],
+        "changed": 0,
+        "better": 0,
+        "worse": 0
+      },
+      "ja": {
+        "n": 90,
+        "means": [
+          7.121811111111113,
+          7.358677777777777,
+          7.618
+        ],
+        "changed": 6,
+        "better": 4,
+        "worse": 1
+      },
+      "zh": {
+        "n": 90,
+        "means": [
+          9.199188888888889,
+          10.44431111111111,
+          10.44431111111111
+        ],
+        "changed": 0,
+        "better": 0,
+        "worse": 0
+      }
+    }
+  ],
+  "metrics": [
+    "Argos chrF",
+    "0.3.6 style and reranking chrF",
+    "0.3.7 plus filtered lexical reranking chrF"
+  ],
+  "limitations": [
+    "Same dialogue in three languages per test group. Two development folds may overlap.",
+    "Samples are held out from learned lexical tables. No inference via full game catalog in the evaluation.",
+    "Low character overlap in arbitrary speech; no global semantic quality guarantee.",
+    "Chinese reranking failed on second trial and was withheld.",
+    "Neural promotion still withheld."
+  ]
+}

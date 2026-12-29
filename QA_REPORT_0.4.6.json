@@ -1,0 +1,39 @@
+{
+  "version": "0.4.6",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 176,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.4.6",
+    "first": {
+      "n": 32,
+      "median_ms": 355.025,
+      "p95_ms": 504.39
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.879,
+      "p95_ms": 7.065
+    },
+    "ready": 32,
+    "hits": 33,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Installed DST Text truncation and auto-size methods in Lua 5.1 and LuaJIT using simulated glyph widths at 125 percent text scale",
+    "Full source before clipping, one-line width, multiline width table and height, overflow fallback, stale response protection, restored and externally updated font sizes",
+    "Dashboard shows bounded counts only while connected"
+  ],
+  "limitations": [
+    "Game pixel output not tested. Extremely narrow regions may still overflow.",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

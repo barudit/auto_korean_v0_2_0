@@ -1,0 +1,60 @@
+{
+  "startup": [
+    {
+      "version": "0.4.8",
+      "heartbeat_ms": 14282.89,
+      "approved_ms": 14288.96,
+      "novel_ms": 14349.34
+    },
+    {
+      "version": "0.4.9",
+      "heartbeat_ms": 54.56,
+      "approved_ms": 61.43,
+      "novel_ms": 14570.03,
+      "index_reused": false
+    },
+    {
+      "version": "0.4.9",
+      "heartbeat_ms": 56.76,
+      "approved_ms": 62.44,
+      "novel_ms": 8321.78,
+      "index_reused": true
+    }
+  ],
+  "version": "0.4.9",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 186,
+    "neural": 9
+  },
+  "burst": {
+    "version": "0.4.9",
+    "first": {
+      "n": 32,
+      "median_ms": 307.47,
+      "p95_ms": 603.98
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.927,
+      "p95_ms": 26.047
+    },
+    "ready": 32,
+    "hits": 34,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Private loopback bridge.main, copy of real database, 129127 approved records. One launch per condition, seed already imported, background training disabled.",
+    "Warmup queue, shutdown, cached versus rebuilt voice tables, checksum and corrected data invalidation"
+  ],
+  "limitations": [
+    "Excludes Python imports, updater and seed import. No game pixel test.",
+    "New input still waits for backend and index. Initial rebuild slightly slower than previous release.",
+    "Free dialogue semantic quality remains under evaluation"
+  ]
+}

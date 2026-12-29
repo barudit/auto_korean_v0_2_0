@@ -1,0 +1,132 @@
+{
+  "training_trials": {
+    "0.4.2": {
+      "sample_start": null,
+      "sample_position": null,
+      "distinct_rows_this_job": null,
+      "stream_size": null,
+      "optimizer_resumed": null,
+      "steps": 1900,
+      "steps_this_job": 60,
+      "validation_groups": 64,
+      "baseline_chrf": 11.263498102410008,
+      "candidate_hybrid_chrf": 4.68682967809259,
+      "quality_guard": {
+        "regressions": 23,
+        "improvements": 7,
+        "added_risks": 22
+      },
+      "promotion_eligible": false
+    },
+    "0.4.3": {
+      "sample_start": 0,
+      "sample_position": 720,
+      "distinct_rows_this_job": 720,
+      "stream_size": 101191,
+      "optimizer_resumed": false,
+      "steps": 1900,
+      "steps_this_job": 60,
+      "validation_groups": 64,
+      "baseline_chrf": 11.263498102410008,
+      "candidate_hybrid_chrf": 4.316554793604109,
+      "quality_guard": {
+        "regressions": 23,
+        "improvements": 4,
+        "added_risks": 27
+      },
+      "promotion_eligible": false
+    },
+    "resume-0.4.3": {
+      "sample_start": 720,
+      "sample_position": 1440,
+      "distinct_rows_this_job": 719,
+      "stream_size": 101191,
+      "optimizer_resumed": true,
+      "steps": 1960,
+      "steps_this_job": 60,
+      "validation_groups": 64,
+      "baseline_chrf": 11.263498102410008,
+      "candidate_hybrid_chrf": 4.831305826089737,
+      "quality_guard": {
+        "regressions": 23,
+        "improvements": 6,
+        "added_risks": 25
+      },
+      "promotion_eligible": false
+    }
+  },
+  "sampling_simulation": {
+    "pool": 101191,
+    "per_job": 9600,
+    "coverage": [
+      {
+        "job": 1,
+        "old": 9132,
+        "new": 9568
+      },
+      {
+        "job": 2,
+        "old": 9132,
+        "new": 19084
+      },
+      {
+        "job": 3,
+        "old": 9132,
+        "new": 28540
+      },
+      {
+        "job": 4,
+        "old": 9132,
+        "new": 37919
+      },
+      {
+        "job": 5,
+        "old": 9132,
+        "new": 47242
+      },
+      {
+        "job": 6,
+        "old": 9132,
+        "new": 56525
+      }
+    ]
+  },
+  "version": "0.4.3",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 165,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.4.3",
+    "first": {
+      "n": 32,
+      "median_ms": 310.28,
+      "p95_ms": 603.87
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.584,
+      "p95_ms": 8.564
+    },
+    "ready": 32,
+    "hits": 31,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Isolated snapshot training and AdamW resume",
+    "Coverage simulation, 6 full CPU jobs of 600 steps x 16 with fixed data, not six neural runs",
+    "Resume equivalent to uninterrupted sampling",
+    "Dashboard counters and weight change reset"
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

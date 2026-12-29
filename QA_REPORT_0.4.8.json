@@ -1,0 +1,62 @@
+{
+  "numeric": {
+    "lupa.lua51": {
+      "n": 562,
+      "correct": 548,
+      "particle_adjusted": 4,
+      "declined": 10,
+      "wrong": 0
+    },
+    "lupa.luajit21": {
+      "n": 562,
+      "correct": 548,
+      "particle_adjusted": 4,
+      "declined": 10,
+      "wrong": 0
+    },
+    "ticks": {
+      "n": 1000,
+      "median_ms": 0.3054000007978175,
+      "p95_ms": 0.39600000309292227,
+      "drafts": 0,
+      "queued": 0
+    }
+  },
+  "version": "0.4.8",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 183,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.4.8",
+    "first": {
+      "n": 32,
+      "median_ms": 354.81,
+      "p95_ms": 504.85
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.634,
+      "p95_ms": 6.402
+    },
+    "ready": 32,
+    "hits": 34,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Rendered numeric placeholders using Lua 5.1 and LuaJIT, same 562 inputs. Template reuse only, no new semantic benchmark.",
+    "Registration and exact correction precedence, hold removal, speaker and owner boundaries",
+    "Numeric cache eviction after 256 different UI labels, immediate local service lookup 1000 times"
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

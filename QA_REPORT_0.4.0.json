@@ -1,0 +1,47 @@
+{
+  "meaning": {
+    "pairs": 106312,
+    "mutations": 110,
+    "detected": 33,
+    "부정 표현 누락 가능성": 1409,
+    "수치 증가·감소 방향 반전 의심": 1
+  },
+  "version": "0.4.0",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 151,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.4.0",
+    "first": {
+      "n": 32,
+      "median_ms": 305.24,
+      "p95_ms": 603.99
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.658,
+      "p95_ms": 9.577
+    },
+    "ready": 32,
+    "hits": 35,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Negation and direction risk ranking",
+    "Frequent stability polling",
+    "Direction reversal excluded from pseudo training",
+    "Reordered clauses"
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "version": "0.2.8",
+  "recorded_utc": "2026-12-27T07:33:23.621312+00:00",
+  "general_passed": 115,
+  "general_skipped": 4,
+  "neural_passed": 4,
+  "total_unique_passed": 119,
+  "reviewed_seed_rows": 129118,
+  "self_training": {
+    "job_id": "ef915835a1c240eebdee1c2c7a4674c5",
+    "steps_this_job": 600,
+    "steps": 1240,
+    "self_training_examples": 2048,
+    "self_training_weight": 0.2,
+    "weights_changed": true,
+    "baseline_chrf": 10.694272138631446,
+    "candidate_hybrid_chrf": 6.887375502966733,
+    "promoted": false,
+    "validation_approved_only": true,
+    "heldout_source_groups_disjoint": true
+  },
+  "self_training_labels_never_auto_approved": true,
+  "ocr_local_only": true,
+  "desktop_capture_for_runtime_ocr": false,
+  "original_mod_sources_modified": false,
+  "keyboard_mouse_input": false,
+  "uploaded": false,
+  "all_installed_mods_complete": false,
+  "actual_tree_suki": {
+    "registered_suki_chinese_dialogue_paths": 3149,
+    "unapproved_or_held_registered_paths": 0,
+    "new_human_reviewed_or_reused_pairs": 112,
+    "existing_guarded_pairs": 3037,
+    "all_dialogues_triggered_in_game": false,
+    "dynamic_unregistered_dialogues_pending": true,
+    "player_authored_chat_test_stored": false
+  },
+  "actual_speech_cases": 5,
+  "actual_speech_word_loss": 0,
+  "actual_speech_width_overflow": 0,
+  "native_chat_test_unchanged_and_not_stored": true,
+  "actual_rimuru_ocr_labels": [
+    {
+      "source": "飞行",
+      "target": "비행",
+      "width": 68,
+      "height": 48,
+      "font": 56
+    },
+    {
+      "source": "拟态",
+      "target": "의태",
+      "width": 70,
+      "height": 50,
+      "font": 56
+    },
+    {
+      "source": "贤",
+      "target": "현자",
+      "width": 44.625,
+      "height": 31.875,
+      "font": 35.7
+    }
+  ],
+  "actual_ocr_detected_icon": "mimic.tex",
+  "ornamental_image_fallbacks": [
+    "flight.tex",
+    "sage.tex"
+  ],
+  "image_pixel_visual_verification_complete": false,
+  "visual_limitation": "Sky capture showed unrelated fullscreen application; no focus/input change attempted",
+  "previous_actual_checks_report": "QA_REPORT_0.2.7.json",
+  "remaining": [
+    "Other installed mods and other character dialogue",
+    "Dynamic unregistered Tree dialogue and other UI",
+    "Pixel visual check while unrelated fullscreen application is occluding capture",
+    "Unsupported animated/shader-based text and difficult OCR fonts"
+  ],
+  "installed_source_hashes": {
+    "modmain.lua": "3d4f3ed07849196a400e9f586e17c2bca7e77dc63bdfe24fbcf195e261cef5e6",
+    "modinfo.lua": "8cc1ccd9ae83b86d90650cbfcf5931671b3048ab75705a54c07ec96643a6c110",
+    "scripts/autoko_suigintou_reviewed.lua": "e22ea2560a3121e37a0eaf5b1f7df8af4fd18b0f43caf1ef7231c8eb04fa4cee",
+    "scripts/autoko_rimuru_layout.lua": "9121c6c62985ed35d0c5c1b2d42d6297d8385262f65074121b0e83fb39dd9022",
+    "scripts/autoko_tree_layout.lua": "9567a0cc679518a3be36946a00f74580b7d4da2c1f809188b16aaa4e1bba35ab",
+    "scripts/autoko_tree_news.lua": "a28fcfddbb7780767aaef8d44a03c03ea69e15062586f281864fda2640e31707",
+    "scripts/autoko_images.lua": "5da3dc274d931eedb09937a807171e7f2bece81d9d511809dae3c4a6c41a4f4d"
+  },
+  "final_live_smoke": {
+    "service_version": "0.2.8",
+    "self_training_enabled": true,
+    "ocr_enabled": true,
+    "confirmed_native_dialogue_response": {
+      "state": "ready",
+      "text": "두 송이 꽃이 저마다 제 이야기를 들려주는구나."
+    },
+    "partial_draft_is_flagged": true,
+    "image_labels": [
+      "비행",
+      "의태",
+      "현자"
+    ],
+    "game_connection_observed_in_native_logs": true,
+    "no_external_ocr": true
+  },
+  "installed_directly_applied": true,
+  "fixed_project_folder": "D:\\Don't Starve Mod\\Upload\\dst_auto_korean"
+}

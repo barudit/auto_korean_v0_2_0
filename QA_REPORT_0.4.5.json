@@ -1,0 +1,68 @@
+{
+  "noun_trials": {
+    "71849": {
+      "n": 270,
+      "changed": 12,
+      "better": 12,
+      "worse": 0,
+      "mean_diff": 0.2465990693943471
+    },
+    "135899": {
+      "n": 270,
+      "changed": 14,
+      "better": 14,
+      "worse": 0,
+      "mean_diff": 0.5179604962408135
+    },
+    "584921": {
+      "n": 270,
+      "changed": 16,
+      "better": 16,
+      "worse": 0,
+      "mean_diff": 0.9980007705270107
+    }
+  },
+  "oversize_loopback": {
+    "before_413": 99,
+    "after_413": 100,
+    "attempts_per_run": 100
+  },
+  "version": "0.4.5",
+  "stable": false,
+  "uploaded": false,
+  "game_executed": false,
+  "original_mods_changed": false,
+  "compatibility_patch_changed": false,
+  "tests": {
+    "host": 175,
+    "neural": 4
+  },
+  "burst": {
+    "version": "0.4.5",
+    "first": {
+      "n": 32,
+      "median_ms": 308.14,
+      "p95_ms": 605.76
+    },
+    "cached_eight": {
+      "n": 20,
+      "median_ms": 5.919,
+      "p95_ms": 8.423
+    },
+    "ready": 32,
+    "hits": 33,
+    "failed": 0,
+    "errors": 0
+  },
+  "validated": [
+    "Display-only name and particle correction on three held-out splits of cached raw dialogue. Same scenes across three languages, not independent samples or semantic evaluation.",
+    "Preserves approved text and raw teacher labels",
+    "Checks conflicting translations and inflected or accented nouns",
+    "Oversize HTTP request test on loopback"
+  ],
+  "limitations": [
+    "Game pixel output not tested",
+    "Latency is first-ready on loopback after startup",
+    "Accuracy of unrestricted free-text translation remains limited"
+  ]
+}
